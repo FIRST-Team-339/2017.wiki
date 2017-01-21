@@ -1,4 +1,4 @@
 Homepage for Electrical Engineering
 
-# Contents
+### Contents
 [Test Page 1](testpage1)
