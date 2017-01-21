@@ -1,3 +1,3 @@
-Homepage for Electrical Engineering
+Software Engineering Wiki Homepage
 
 [Test Page 1](testpage1)
