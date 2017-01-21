@@ -1,1 +1,1 @@
-FIRST Robotics Competition Team 339 Kilroy
+FIRST Robotics (FRC) Team 339 Kilroy
