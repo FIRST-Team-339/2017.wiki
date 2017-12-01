@@ -1,4 +1,4 @@
 ### [Home](home)
 ### [Software Engineering](Software-Engineering)
-[GRIP](GRIP)
+[Vision Processing](Vision Processing)
 ### [Electrical Engineering](Electrical-Engineering)
