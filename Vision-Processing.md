@@ -1,3 +1,3 @@
 ## Contents
 
-[GRIP](GRIP Program)
+[GRIP Program](GRIP)
