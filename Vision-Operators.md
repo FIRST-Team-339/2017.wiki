@@ -1,0 +1,11 @@
+A list of the most useful operators for retro-reflective tape targeting.
+
+### Threshold
+Usually the first operator that should act on an image. It creates and outputs a binary image (Only black and white; no grayscale) showing only the colors that are inside the defined range. Groups of these colors create what we refer to as "blobs"
+
+![](https://i.imgur.com/YXyz98i.png)
+
+In order to tune a threshold, you must reduce the range on both sides for all values until the object starts to disappear, then back off just a little bit for some headroom. This is the same for all threshold forms, such as HSL (Hue, Saturation, Luminance), HSV (Hue, Saturation, Value), or BGR / RGB (Red, Green, Blue).
+### Find Contours
+The Find Contours operator will input a binary image (usually from a threshold operator) and obtain numerical data that reflect information such as area and center point from each blob detected in the image.
+
