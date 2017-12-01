@@ -1,4 +1,3 @@
-# GRIP
 The program used in conjunction with the class VisionProcessor is called GRIP. It generates a class based on what we want the camera to look for.
 ## The Interface
 When you start up the program, you are greeted with this interface:
