@@ -1,4 +1,4 @@
 ### [Home](home)
 ### [Software Engineering](Software-Engineering)
-##[GRIP](GRIP)
+[GRIP](GRIP)
 ### [Electrical Engineering](Electrical-Engineering)
