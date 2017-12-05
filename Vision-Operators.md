@@ -8,4 +8,9 @@ Usually the first operator that should act on an image. It creates and outputs a
 In order to tune a threshold, you must reduce the range on both sides for all values until the object starts to disappear, then back off just a little bit for some headroom. This is the same for all threshold forms, such as HSL (Hue, Saturation, Luminance), HSV (Hue, Saturation, Value), or BGR / RGB (Red, Green, Blue).
 ### Find Contours
 The Find Contours operator will input a binary image (usually from a threshold operator) and obtain numerical data that reflect information such as area and center point from each blob detected in the image.
+### Filter Contours
+After finding the contours, you must set limits to what contours to keep and discard. Usually, the blobs will be filtered by area so that smaller specs of light are filtered out. However, there are many options that can be tuned further.
 
+![](https://i.imgur.com/Pn5wpU0.png)
+
+***The operator chain MUST end with filter contours.**
