@@ -19,7 +19,8 @@ When exporting a project from GRIP into the Kilroy project, you must go to _Tool
 
 **Implement WPILib VisionPipeline = unchecked**
 
-**Save Location = C:\Users\Robotics\2017\src\org\usfirst\frc\team339\vision\opencv**
+**Save Location for Kilroy 2017 = C:\Users\Robotics\2017\src\org\usfirst\frc\team339\vision\opencv**
+**Save Location for Kilroy 2016 = C:\Users\Robotics\2017\src\org\usfirst\frc\team339\Vision\opencv**
 
 **package name = org.usfirst.frc.team339.vision.opencv**
 
