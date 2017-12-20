@@ -1,6 +1,6 @@
 The VisionProcessor class extends AutoGenVision: the code generated from GRIP. The purpose of it is to simplify the processing, sorting, and calculations for general purposes.
 ### Creating the Object
-When you create the VisionProcessor object, you will have to either input the IP for the camera (usually 10.3.39.11) WITHOUT the .mjpeg extension. This is because the CameraServer will pick up the camera for vision, and streaming to the driver station. Or, you will input the USB camera ID. 0 will pick up the default camera, and 1, 2, etc. are the alternates.
+When you create the VisionProcessor object, you will have to either input the IP for the camera (usually 10.3.39.11) WITHOUT the .mjpg extension. This is because the CameraServer will pick up the camera for vision, and streaming to the driver station. Or, you will input the USB camera ID. 0 will pick up the default camera, and 1, 2, etc. are the alternates.
 
 You will then select which model camera you are using, for post-processing calculations.
 
