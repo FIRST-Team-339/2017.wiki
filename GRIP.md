@@ -23,6 +23,8 @@ When exporting a project from GRIP into the Kilroy project, you must go to _Tool
 
 **Save Location for Kilroy 2016 = C:\Users\Robotics\2017\src\org\usfirst\frc\team339\Vision\opencv**
 
-**package name = org.usfirst.frc.team339.vision.opencv**
+**package name = org.usfirst.frc.team339.vision**
+
+**class name = AutoGenVision.java**
 
 This will export the file directly into the Kilroy project, and you should only need to refresh the file with f5 if you have it open in a tab. You are ready to go!
