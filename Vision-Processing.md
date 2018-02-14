@@ -8,3 +8,6 @@
 
 [Vision Processor Class](VisionProcessor-Class)
      -Overview of Kilroy's VisionProcessor.java
+
+[Axis Camera Optimal Settings](Axis-Camera-Optimal-Settings)
+     -The optimal settings for the axis camera to pick up retro-reflective tape with a green ringlight.
