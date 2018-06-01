@@ -11,3 +11,5 @@
 
 [Axis Camera Optimal Settings](Axis-Camera-Optimal-Settings)
      -The optimal settings for the axis camera to pick up retro-reflective tape with a green ringlight.
+[Examples] (Examples)
+     - Some of the useful functions 
