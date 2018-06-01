@@ -5,6 +5,8 @@ When you start up the program, you are greeted with this interface:
 
 The first step to starting a GRIP project is to choose a source. You will be able to choose from multiple sources, but you will most likely be using either Webcam (USB camera), IP camera, or Image(s).
 
+To add the axis camera to GRIP, go to add source, and select IP Camera. The format IP Camera URL is 10.3.39.XX/mjpg/video.mjpg.
+
 Next you should be able to choose from a list of operators, located on the right. After choosing a source and operator, you will need to connect the _output node_ from the source to the _input node_ on the operator.
 
 You can view the output of each operator and the source by pressing the eye button on the bottom of each tile.
