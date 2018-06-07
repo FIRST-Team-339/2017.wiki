@@ -1,6 +1,6 @@
 The program used in conjunction with the class VisionProcessor is called GRIP. It generates a class based on what we want the camera to look for.
 ## The Interface
-When you start up the program, you are greeted with this interface:
+When you start up the program, you are presented with this interface:
 ![](https://i.imgur.com/0W9rHix.png)
 
 The first step to starting a GRIP project is to choose a source. You will be able to choose from multiple sources, but you will most likely be using either Webcam (USB camera), IP camera, or Image(s).
