@@ -1,4 +1,3 @@
-[[Vision Testing]]
 ### Get the number of blobs filtered
 You could use this to verify that you are getting blobs
 `visionProcessor.getParticleReports().length`
