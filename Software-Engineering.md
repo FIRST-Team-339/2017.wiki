@@ -4,4 +4,4 @@ Software Engineering Wiki Homepage
 
 [Ultrasonic failings](Ultrasonic failings)
 
-[[Vision Processing]] (Vision Processing)
+[[Vision Processing]]
